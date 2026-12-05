@@ -5,7 +5,7 @@ Video editor, web developer and AI content creator based in Cairo, Egypt. I make
 ### What I'm building
 
 - **[AXORIA](https://amirbasha.vercel.app/)** — my personal creative brand and the portfolio site behind it.
-- Short-form content for five channels: Vireon (horror stories), Hadoota (fruit-character stories), Agayeb (strange facts), English Bel Masry (English in Egyptian Arabic), and Tech Bel Arabi (AI and tech tips).
+- Short-form content for four channels: Vireon (horror stories), Hadoota (fruit-character stories), English Bel Masry (English in Egyptian Arabic), and Tech Bel Arabi (AI and tech tips).
 
 ### Tools
 
