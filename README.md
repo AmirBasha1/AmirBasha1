@@ -1,19 +1,18 @@
-# Amir Basha
+### Amir Basha — Web Developer
 
-Video editor, web developer and AI content creator based in Cairo, Egypt. I make short-form video and I build the web side around it.
+I build websites and small web apps by hand with HTML, CSS and JavaScript, then deploy them on Vercel from GitHub. No framework, no page builder, no trackers.
 
-### What I'm building
+**What I'm building**
 
-- **[AXORIA](https://amirbasha.vercel.app/)** — my personal creative brand and the portfolio site behind it.
-- Short-form content for four channels: Vireon (horror stories), Hadoota (fruit-character stories), English Bel Masry (English in Egyptian Arabic), and Tech Bel Arabi (AI and tech tips).
+- **[amir-webdev](https://amir-webdev.vercel.app/)** — my portfolio, in English and Arabic: what I build, the work I have, and how to reach me. Source: [AmirBasha1/amir-webdev](https://github.com/AmirBasha1/amir-webdev).
 
-### Tools
+**What I work with**
 
-- **Video:** mobile editing in VN, AI-assisted visuals
-- **Web:** React, Vite, Tailwind CSS
-- **Learning next:** Premiere Pro, DaVinci Resolve, After Effects, color grading
+HTML · CSS · JavaScript · Git · GitHub · Vercel · Lighthouse
 
-### Links
+**Find me**
 
-- Portfolio: https://amirbasha.vercel.app/
+- Portfolio: https://amir-webdev.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/amir-basha11
+- Instagram: https://www.instagram.com/itz.mero1
+- Email: amir.basha.dev@gmail.com
